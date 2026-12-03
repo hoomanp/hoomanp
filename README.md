@@ -1,18 +1,18 @@
 # Hooman Parta
-**Principal Engineering Leader (MSFT L67) & Principal Architect | Cloud Platforms, SRE & AI Systems**  
-*Former Senior Director of Engineering (Nuance) • Principal Engineering Manager (Microsoft) • CISSP*
+**Principal Engineering Manager | Cloud Platforms, SRE & AI Infrastructure**  
+*Ex-Principal Engineering Manager (Microsoft L67) • Former Senior Director of Engineering (Nuance) • CISSP*
 
-[LinkedIn](https://www.linkedin.com/in/hooman-parta) • Los Angeles, CA / Remote
+[LinkedIn](https://www.linkedin.com/in/hooman-parta) • [hooman.one](https://hooman.one) • Los Angeles, CA / Remote
 
 ---
 
-### Executive Overview
-Engineering leader and Principal Architect with 25+ years of experience building and operating large-scale cloud platforms, SRE organizations, and regulated enterprise voice/AI infrastructure. Proven track record managing $40M+ infrastructure budgets and leading global organizations of 50+ engineers across NA, EMEA, and APAC through 5 engineering managers.
+### Overview
+Engineering leader with 25+ years of experience building and operating large-scale cloud platforms, SRE organizations, and regulated enterprise voice/AI infrastructure. Most recently Principal Engineering Manager (L67) at Microsoft, following 11 years at Nuance Communications rising to Senior Director of Cloud & Platform Engineering through its acquisition by Microsoft. Proven track record managing $40M+ infrastructure budgets and leading global organizations of 50+ engineers across NA, EMEA, and APAC through 5 engineering managers.
 
 ### Verified Production Scale & Organizational Impact
 * **Global Organization & Talent Retention:** Led a 50+ engineer global platform and SRE organization across NA, EMEA, and APAC through 5 engineering managers; maintained 90% key talent retention through the Microsoft acquisition, kept voluntary attrition under 5%, and promoted 5 ICs into engineering management.
-* **High-Availability Platform Scale (~1B Sessions/Month):** Owned platform reliability, cloud infrastructure, and production operations supporting ~1 billion monthly enterprise voice AI sessions at 99.9%+ availability.
-* **Infrastructure Economics & Fleet Modernization ($40M+ Budget / 10,000+ Nodes):** Directed Architecture Review Board (ARB) decisions, build-vs-buy trade-offs, and data center consolidation across a $40M+ infrastructure budget, overseeing the migration of 10,000+ compute nodes to cloud-native Kubernetes with automated OpenSLO error budgets.
+* **High-Availability Platform Scale (~1B Sessions/Month):** Owned platform reliability, cloud infrastructure, and production operations supporting ~1 billion monthly enterprise voice AI sessions at 99.9%+ availability; reduced incident resolution time ~40%.
+* **Infrastructure Economics & Fleet Modernization ($40M+ Budget / 10,000+ Nodes):** Directed Architecture Review Board (ARB) decisions, build-vs-buy trade-offs, and data center consolidation across a $40M+ infrastructure budget, overseeing the migration of 10,000+ compute nodes to cloud-native Kubernetes with automated SLO error budgets.
 
 ---
 
@@ -23,7 +23,7 @@ Engineering leader and Principal Architect with 25+ years of experience building
    * **Focus:** Enforcing an *"approved equals authorized"* runtime invariant across Model Context Protocol (MCP) servers and agent tool loops.
    * **Mechanism:** Canonicalizes tool payloads (`SHA-256`), validates state admissibility and Ed25519 approval tokens deterministically in <1 ms (zero LLM latency overhead), and fails closed on parameter drift. Verified against 72 automated invariant tests.
 
-2. **[dispatch](https://github.com/hoomanp/dispatch) — Capability-Aware LLM Inference Router & FinOps Gateway**
+2. **[dispatch](https://github.com/hoomanp/dispatch) — Capability-Aware LLM Routing Reference Implementation**
    * **Focus:** Evaluating multi-tier model routing, prefix-aware caching, and latency circuit-breaking to control multi-step workflow inference costs.
    * **Mechanism:** Routes low-entropy intents to compact models while reserving frontier models for high-ambiguity reasoning, cutting synthetic benchmark workflow costs by ~68–80% while preserving quality tolerances.
 
