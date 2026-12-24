@@ -1,39 +1,36 @@
 # Hooman Parta
-**Principal Engineering Manager | Cloud Platforms, SRE & AI Infrastructure**  
-*Ex-Principal Engineering Manager (Microsoft L67) • Former Senior Director of Engineering (Nuance) • CISSP*
 
-[LinkedIn](https://www.linkedin.com/in/hooman-parta) • [hooman.one](https://hooman.one) • Los Angeles, CA / Remote
+**Enterprise AI & Engineering Executive**  
+AI Platform Engineering · Technology Transformation · AI Governance & Inference Economics
 
----
+[Website](https://hooman.one) · [LinkedIn](https://www.linkedin.com/in/hooman-parta) · Los Angeles, CA
 
-### Overview
-Engineering leader with 25+ years of experience building and operating large-scale cloud platforms, SRE organizations, and regulated enterprise voice/AI infrastructure. Most recently Principal Engineering Manager (L67) at Microsoft, following 11 years at Nuance Communications rising to Senior Director of Cloud & Platform Engineering through its acquisition by Microsoft. Proven track record managing $40M+ infrastructure budgets and leading global organizations of 50+ engineers across NA, EMEA, and APAC through 5 engineering managers.
+I lead engineering organizations that bring AI into reliable, secure and economically sustainable production at enterprise scale.
 
-### Verified Production Scale & Organizational Impact
-* **Global Organization & Talent Retention:** Led a 50+ engineer global platform and SRE organization across NA, EMEA, and APAC through 5 engineering managers; maintained 90% key talent retention through the Microsoft acquisition, kept voluntary attrition under 5%, and promoted 5 ICs into engineering management.
-* **High-Availability Platform Scale (~1B Sessions/Month):** Owned platform reliability, cloud infrastructure, and production operations supporting ~1 billion monthly enterprise voice AI sessions at 99.9%+ availability; reduced incident resolution time ~40%.
-* **Infrastructure Economics & Fleet Modernization ($40M+ Budget / 10,000+ Nodes):** Directed Architecture Review Board (ARB) decisions, build-vs-buy trade-offs, and data center consolidation across a $40M+ infrastructure budget, overseeing the migration of 10,000+ compute nodes to cloud-native Kubernetes with automated SLO error budgets.
+Nearly 15 years of progressive engineering leadership at Nuance and Microsoft shaped my approach to global platforms, cloud modernization, technology investments and regulated enterprise conversational AI. I also maintain independent open-source reference implementations exploring the authorization and economics of modern AI systems.
 
----
+## Selected production leadership outcomes
 
-### Open-Source Reference Prototypes
-*Hands-on architectural prototypes built to evaluate deterministic agent guardrails, inference routing unit economics, and closed-loop Kubernetes remediation on synthetic benchmarks.*
+- **Organization:** approximately 50 engineers through five engineering managers across North America, EMEA and APAC.
+- **Scale:** led infrastructure and production operations supporting approximately one billion monthly enterprise voice AI sessions.
+- **Investment:** $40M+ infrastructure and vendor budget responsibility, including capacity and architecture decisions.
+- **Transformation:** directed the migration of 10,000+ compute nodes to Kubernetes in nine months.
+- **Talent:** developed engineering managers and helped retain key talent through acquisition integration.
 
-1. **[autonomy-boundary](https://github.com/hoomanp/autonomy-boundary) — Deterministic Policy Enforcement for AI Agents**
-   * **Focus:** Enforcing an *"approved equals authorized"* runtime invariant across Model Context Protocol (MCP) servers and agent tool loops.
-   * **Mechanism:** Canonicalizes tool payloads (`SHA-256`), validates state admissibility and Ed25519 approval tokens deterministically in <1 ms (zero LLM latency overhead), and fails closed on parameter drift. Verified against 72 automated invariant tests.
+These describe historical production platform and organizational leadership, not current LLM inference workloads. See [leadership case studies](https://hooman.one/case-studies.html).
 
-2. **[dispatch](https://github.com/hoomanp/dispatch) — Capability-Aware LLM Routing Reference Implementation**
-   * **Focus:** Evaluating multi-tier model routing, prefix-aware caching, and latency circuit-breaking to control multi-step workflow inference costs.
-   * **Mechanism:** Routes low-entropy intents to compact models while reserving frontier models for high-ambiguity reasoning, cutting synthetic benchmark workflow costs by ~68–80% while preserving quality tolerances.
+## Independent AI systems work
 
-3. **[kube-sre-vantage](https://github.com/hoomanp/kube-sre-vantage) — Closed-Loop Kubernetes SRE & Zero-Trust Remediation**
-   * **Focus:** Combining OpenTelemetry anomaly correlation with short-lived, Just-In-Time (JIT) scoped tokens so automated remediation workflows never hold standing cluster-admin privileges.
+The projects below are reference implementations and experimental prototypes, not claims of enterprise production deployments or regulatory certification.
 
----
+| Project | Engineering focus | Current evidence |
+|---|---|---|
+| [DISPATCH](https://github.com/hoomanp/dispatch) | Model routing, inference cost, prefix caching and quota governance | Synthetic economic model and policy evaluation |
+| [Autonomy Boundary Framework](https://github.com/hoomanp/autonomy-boundary) | Deterministic agent authorization, intent binding and decision evidence | Scoped adversarial scenarios, reference controls and threat model |
+| [Kube-SRE-Vantage](https://github.com/hoomanp/kube-sre-vantage) | AI-assisted incident analysis and least-privilege remediation architecture | Exploratory prototype with mock telemetry |
 
-### Core Competencies
-* **Engineering Leadership:** Global Multi-Site Org Management (50+ engineers, 5 EMs), $40M+ Cloud & CapEx Budget Ownership, M&A Integration & Retention, Architecture Review Board (ARB) Governance.
-* **Cloud & SRE:** Hyperscale Kubernetes (EKS, AKS, GKE), 10,000+ Node Migrations, OpenTelemetry, OpenSLO Error Budgets, Data Center Consolidation.
-* **Security & Compliance:** CISSP Certified, Zero-Trust IAM/JIT Brokering, Regulated Enterprise Systems (HIPAA, SOC 2 Type II, PCI-DSS).
-* **Technical Stack:** Python, Rust, Go, C++, Azure/AWS/GCP, Terraform, PyTorch.
+## Professional background
+
+Founder & Principal Advisor, H&Y Labs (advisory practice; established April 2026). Former Principal Engineering Manager at Microsoft (March 2022–March 2026); progressive roles at Nuance culminating in Senior Director, Cloud & Platform Engineering. CISSP and PMP. Graduate studies in Data Engineering & AI/ML Systems at UCLA (in progress).
+
+[Leadership case studies](https://hooman.one/case-studies.html) · [AI frameworks](https://hooman.one/autonomy-boundary.html) · [Publications](https://hooman.one/publications.html)
